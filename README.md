@@ -1,6 +1,6 @@
 # Soem
 
-A small 2D Unity game inspired by Flappy Bird. The player controls a character, flaps upward with input, avoids moving pipe obstacles, earns score by passing through pipe gaps, and can restart after game over.
+A small 2D Unity game inspired by Flappy Bird. Instead of a bird, the player controls Child Luffy, flapping upward with input, avoiding moving pipe obstacles, earning score by passing through pipe gaps, and restarting after game over.
 
 ## Project Overview
 
@@ -8,11 +8,12 @@ A small 2D Unity game inspired by Flappy Bird. The player controls a character, 
 - **Render pipeline:** Universal Render Pipeline, 2D Renderer
 - **Main scene:** `Assets/Scenes/SampleScene.unity`
 - **Input:** Spacebar or left mouse click
+- **Player:** Child Luffy
 - **Goal:** Survive as long as possible and pass pipes to increase the score
 
 ## Gameplay
 
-The player character is controlled by a `Rigidbody2D`. Pressing Space or clicking makes the character flap upward. Pipes spawn at intervals and move left across the screen. Passing through the middle trigger adds score. Colliding with a pipe or another hazard ends the run, stops pipe movement/spawning, and shows the game-over UI.
+Child Luffy is controlled by a `Rigidbody2D`. Pressing Space or clicking makes him flap upward. Pipes spawn at intervals and move left across the screen. Passing through the middle trigger adds score. Colliding with a pipe or another hazard ends the run, stops pipe movement/spawning, and shows the game-over UI.
 
 ## Controls
 
@@ -33,7 +34,7 @@ Assets/
   pipespawnscript.cs              Pipe spawning and stop logic
   pipemiddletrigger.cs            Score trigger between pipe pairs
   pipe.prefab                     Pipe obstacle prefab
-  image-removebg-preview.png      Player/image asset
+  image-removebg-preview.png      Child Luffy player image asset
   unitytut-pipe.png               Pipe sprite asset
   Scenes/
     SampleScene.unity             Main playable scene
